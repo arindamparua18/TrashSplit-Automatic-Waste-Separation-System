@@ -28,3 +28,6 @@ TrashSplit is an Arduino-based automated waste segregation system designed to se
 - Niranjan
 - Yuvraj Singh
 - Aadarsh Shama
+- <img width="1282" height="716" alt="Screenshot 2026-08-27 at 2 08 34 AM" src="https://github.com/user-attachments/assets/87788ebd-2f8e-4a8e-8327-9f70c36d26ff" />
+<img width="1890" height="1190" alt="Screenshot 2026-08-27 at 2 08 21 AM" src="https://github.com/user-attachments/assets/fbf6db08-4f23-4061-8b89-e579a8ac478d" />
+
